@@ -1,0 +1,4 @@
+html, body { margin:0; padding:0; background:#87ceeb; height:100%; }
+#game { display:block; margin:0 auto; background:linear-gradient(#87ceeb,#cfefff); image-rendering: pixelated; }
+.hud { position:fixed; left:50%; transform:translateX(-50%); top:8px; display:flex; gap:24px; font:700 16px/1.2 ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; background:#ffffffc0; padding:6px 10px; border-radius:10px; box-shadow:0 2px 8px #00000026; }
+.help { position:fixed; left:50%; transform:translateX(-50%); bottom:8px; font:13px system-ui; background:#ffffffc0; padding:4px 8px; border-radius:8px; }
